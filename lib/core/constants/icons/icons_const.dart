@@ -1,0 +1,46 @@
+class IconConst{
+  static const String homeSvg = 'assets/icons/home.svg';
+  static const String journalSvg = 'assets/icons/journal.svg';
+  static const String educationSvg = 'assets/icons/education.svg';
+  static const String moreSvg = 'assets/icons/more.svg';
+  static const String oneId = 'assets/icons/oneId.svg';
+  static const String idPerson = 'assets/icons/idperson.svg';
+  static const String idPerson2 = 'assets/icons/idperson2.svg';
+  static const String personalInfoSvg = 'assets/icons/personalInfo.svg';
+  static const String appealsSvg = 'assets/icons/appeals.svg';
+  static const String helpSvg = 'assets/icons/help.svg';
+  static const String settingsSvg = 'assets/icons/settings.svg';
+  static const String privacySvg = 'assets/icons/privacy.svg';
+  static const String offertaSvg = 'assets/icons/offerta.svg';
+  static const String infoSvg = 'assets/icons/info.svg';
+  static const String logoutSvg = 'assets/icons/logout.svg';
+  static const String webLabel = 'assets/icons/webLabel.svg';
+  static const String profileSvg = 'assets/icons/profile.svg';
+  static const String notificationSvg = 'assets/icons/notification.svg';
+  static const String textboxSvg = 'assets/icons/textbox.svg';
+  static const String langSvg = 'assets/icons/lang.svg';
+  static const String themeSvg = 'assets/icons/theme.svg';
+  static const String deleteSvg = 'assets/icons/delete.svg';
+  static const String scannerSvg = 'assets/icons/scanner.svg';
+  static const String foodSvg = 'assets/icons/food.svg';
+  static const String ingredientSvg = 'assets/icons/ingredient.svg';
+
+  static const String productInfoSvg = 'assets/icons/product_info.svg';
+  static const String pharmInfoSvg = 'assets/icons/pharm_info.svg';
+  static const String fairPriceSvg = 'assets/icons/fair_price.svg';
+  static const String appealMonitoringSvg = 'assets/icons/appeal_monitoring.svg';
+  static const String appealCreateSvg = 'assets/icons/appeal_create.svg';
+  static const String complianceSvg = 'assets/icons/compliance.svg';
+  static const String tablesSvg = 'assets/icons/tables.svg';
+  static const String tnVedSvg = 'assets/icons/pi_tnved.svg';
+  static const String more3Svg = 'assets/icons/more_3.svg';
+  static const String barcodeSvg = 'assets/icons/pi_barcode.svg';
+  static const String scanSvg = 'assets/icons/pi_scan.svg';
+  static const String allSvg = 'assets/icons/pi_descAll.svg';
+  static const String productNameSvg = 'assets/icons/pi_productName.svg';
+  static const String servicesSvg = 'assets/icons/pi_productLocation.svg';
+  static const String addPriceSvg = 'assets/icons/addPrice.svg';
+  static const String objectPriceSvg = 'assets/icons/objectPrice.svg';
+  static const String userSvg = 'assets/icons/user.svg';
+  static const String mapSvg = 'assets/icons/map.svg';
+}
